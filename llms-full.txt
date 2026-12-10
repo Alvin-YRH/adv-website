@@ -14,7 +14,7 @@
 > LinkedIn (company): https://www.linkedin.com/company/advmarksolution/
 
 This file contains the full text of every page on advmarketing.biz.
-Generated 2026-11-25. Structured index: https://advmarketing.biz/llms.txt
+Generated 2026-12-10. Structured index: https://advmarketing.biz/llms.txt
 
 
 
@@ -669,7 +669,7 @@ See the Numbers
 
 The short answer
 
-For ads in Malaysia, a Meta lead conversation costs about RM10 to RM22 in our recent accounts, and above RM40 in harder verticals such as beauty, and a Google Search lead costs from RM2.41 in high-volume insurance to RM59.12 in specialist healthcare. Meta awareness CPMs run about RM1.17 to RM1.41. These figures come from our own digital advertising accounts, past and current, not from published averages. Current client figures are for the 30 days to 18 Nov 2026.
+For ads in Malaysia, a Meta lead conversation costs about RM14 to RM22 in our recent accounts, and above RM40 in harder verticals such as beauty, and a Google Search lead costs from RM2.41 in high-volume insurance to RM59.12 in specialist healthcare. Meta awareness CPM ran RM1.41 for two F&B brands. These figures come from our own digital advertising accounts, past and current, not from published averages. Current client figures are for the 30 days to 18 Nov 2026.
 
 RM1,500 to RM2,000 a month is our practical floor for Meta lead generation. Below it, results come too slowly to judge. In our accounts, Google Search needs around RM3,000 a month. Multi-channel becomes viable around RM5,000. Agency management fees sit on top of ad spend. Management fees start from RM800 a month, depending on objective and account size. For Malaysian business accounts, 8% SST applies to ad spend.
 
@@ -688,20 +688,20 @@ Advertising costs in Malaysia by channel, from ADV client accounts
 Channel | What it costs | Measured outcomes | Best for | Monthly floor
 
 Meta awareness Facebook & Instagram
-CPM RM1.17 to RM1.41
-Home energy services at RM1.17 CPM (30 days to 18 Nov 2026). Two F&B brands reached 317,000 people on a combined RM1,000 budget at RM1.41 CPM, RM0.016 per video view.
+CPM RM1.41
+Two F&B brands reached 317,000 people on a combined RM1,000 budget at RM1.41 CPM, RM0.016 per video view.
 Local visibility, launches, footfall
 RM500–1,000
 
 Meta lead generation Conversion-optimised
-RM10.25 to RM21.53 per lead; RM41.41 in beauty
-Home energy services RM11.70 blended, best campaign RM10.25 per lead at 3.2% CTR (30 days to 18 Nov 2026). B2B services RM21.53 (30 days to 14 Sep 2026), down from RM37.40 before we took over. Beauty and wellness reached RM14.04 in month 3 but ended at RM41.41 (Sep 2026).
+RM14.04 to RM21.53 per lead; RM41.41 in beauty
+B2B services RM16.60 in the first 30 days, down from RM37.40 before we took over, and RM21.53 in the 30 days to 14 Sep 2026. Beauty and wellness reached RM14.04 in month 3 but ended at RM41.41 (Sep 2026).
 Service businesses, appointments, enquiries
 RM1,500–2,000
 
 Google Search High-intent capture
 CPC RM7.58 to RM13.84 Competitive terms, measured before Sep 2026
-Specialist healthcare RM59.12 per acquisition on a five-figure monthly spend, back under its RM85 target (30 days to 18 Nov 2026). Home energy services RM9.11 per WhatsApp tap. Insurance and fintech RM2.41 per lead over a 12-month engagement with Performance Max.
+Specialist healthcare RM59.12 per acquisition on a five-figure monthly spend, back under its RM85 target (30 days to 18 Nov 2026). Insurance and fintech RM2.41 per lead over a 12-month engagement with Performance Max.
 Demand that already exists and gets searched
 RM3,000
 
@@ -711,7 +711,7 @@ A 51-day seasonal fashion and retail campaign: RM18,588 spend returned RM321,517
 Seasonal pushes, e-commerce, established brands
 RM5,000+
 
-Figures are drawn from accounts across F&B, beauty, B2B services, healthcare, insurance, retail and home energy services. Current live numbers are published on our Live Results Board , updated weekly.
+Figures are drawn from accounts across F&B, beauty, B2B services, healthcare, insurance and retail. Current live numbers are published on our Live Results Board , updated weekly.
 
 What a lead actually costs
 
@@ -788,13 +788,13 @@ Common questions
 Straight answers on Malaysian ad costs, benchmarks and where to start.
 
 How much does advertising cost in Malaysia? +
-Meta awareness CPMs run about RM1.17 to RM1.41, and a Meta lead conversation costs about RM10 to RM22 in our recent accounts, and above RM40 in harder verticals such as beauty. Google Search CPCs ran RM7.58 to RM13.84 on competitive terms in our accounts before September 2026. Google cost per lead runs from RM2.41 in high-volume insurance (12-month engagement) to RM59.12 in specialist healthcare (30 days to 18 Nov 2026). Ad spend excludes management fees. Management fees start from RM800 a month, depending on objective and account size. See our pricing page .
+Meta awareness CPM ran RM1.41 for two F&B brands, and a Meta lead conversation costs about RM14 to RM22 in our recent accounts, and above RM40 in harder verticals such as beauty. Google Search CPCs ran RM7.58 to RM13.84 on competitive terms in our accounts before September 2026. Google cost per lead runs from RM2.41 in high-volume insurance (12-month engagement) to RM59.12 in specialist healthcare (30 days to 18 Nov 2026). Ad spend excludes management fees. Management fees start from RM800 a month, depending on objective and account size. See our pricing page .
 
 Which channel should I start with? +
 Google Search if people already search for what you sell, because it captures existing intent. Meta if your product needs to be shown or explained first. Under RM3,000/month, run one channel properly rather than splitting a thin budget across both.
 
 What's a good CPM in Malaysia? +
-On awareness campaigns, RM1.17 to RM1.41 is achievable with broad targeting and strong creative. A home energy services account ran awareness at RM1.17 in the 30 days to 18 Nov 2026. Conversion-optimised campaigns ran RM10 to RM15 in our accounts before September 2026, because the algorithm bids for a narrower, higher-value audience. A rising CPM on a stable audience usually signals creative fatigue, not market conditions.
+On awareness campaigns, around RM1.41 is achievable with broad targeting and strong creative. Two F&B brands ran awareness at RM1.41 CPM, reaching 317,000 people on a combined RM1,000 budget. Conversion-optimised campaigns ran RM10 to RM15 in our accounts before September 2026, because the algorithm bids for a narrower, higher-value audience. A rising CPM on a stable audience usually signals creative fatigue, not market conditions.
 
 Is Malaysia cheaper than Singapore or the US? +
 Yes, substantially. Malaysian CPMs and CPCs run a fraction of comparable Singapore or US auction prices. In our view, part of the reason is that fewer advertisers compete per head of population. That makes Malaysia an efficient place to test creative before scaling into pricier regional markets.
@@ -1525,13 +1525,13 @@ Run ads that start a conversation, make replying easy, and come back to the peop
 
 What this looks like in our accounts
 
-Home energy services
+Beauty and wellness
 
-RM11.70
+36% lower
 
-per WhatsApp lead conversation on Meta, down from RM13.06. The best campaign ran at RM10.25 per lead.
+cost per lead on Meta over three months, from RM22 to RM14.04, on RM1,500 to RM1,800 a month.
 
-30 days to 18 Nov 2026
+Over 3 months
 
 B2B services
 
@@ -1554,7 +1554,7 @@ Every number above is on our Live Results Board , updated weekly, misses include
 Read the detail
 Likes do not pay the bills. The goal is a conversation with someone who might buy, at a cost that works for your business.
 
-Click to WhatsApp ads. The person taps the ad, WhatsApp opens with a message already written, and they press send. No form, no page to load. For our home energy services client, the best campaign ran at RM10.25 per lead with a 3.2% click through rate.
+Click to WhatsApp ads. The person taps the ad, WhatsApp opens with a message already written, and they press send. No form, no page to load.
 
 Instant lead forms. When you need details before you call, a Meta lead form works well. Add one or two questions that filter out people who are not a fit.
 
@@ -1609,7 +1609,7 @@ Ad spend is paid to the platform, separate from the fee. Malaysian business acco
 Read the detail
 Ad spend. This goes to Meta or TikTok, not the agency. For Meta lead generation, about RM1,500 to RM2,000 a month is the practical floor in our experience. Below that, a campaign collects too few leads each week to learn what works. Smaller budgets are fine for awareness or a first test. Add 8% SST for Malaysian business accounts.
 
-Cost per view. Adamigo projects Meta CPM for Malaysia at about US$4.80 in 2026, based on industry benchmarks and late 2025 data. Real costs vary by objective: our home energy services client's awareness campaign ran at RM1.17 CPM.
+Cost per view. Adamigo projects Meta CPM for Malaysia at about US$4.80 in 2026, based on industry benchmarks and late 2025 data. Real costs vary by objective: two F&B brands' awareness campaigns ran at RM1.41 CPM.
 
 Fees. Every engagement starts with a free ad account audit using view-only access to your Meta Business Manager. The minimum engagement is 3 months, because communication and a working rhythm take time. It varies by client and industry.
 
@@ -1696,7 +1696,7 @@ Yes, but you do not need to post every day. Organic posts build trust, and peopl
 Can social media ads send leads straight to WhatsApp?
 +
 
-Yes. Click to WhatsApp ads on Facebook and Instagram open a chat with a message already typed. For most service businesses in Malaysia this is where we start. Our home energy services client paid RM11.70 per WhatsApp lead conversation on Meta in the 30 days to 18 November 2026.
+Yes. Click to WhatsApp ads on Facebook and Instagram open a chat with a message already typed. For most service businesses in Malaysia this is where we start.
 
 Get started
 
@@ -2221,7 +2221,7 @@ Campaign structure, budgets, bidding and placements across Feed, Stories and Ree
 
 #### Click-to-WhatsApp ads
 
-Ads that open a WhatsApp chat with your team. Our home energy services client gets its Meta leads this way.
+Ads that open a WhatsApp chat with your team, with a first message already typed.
 
 03
 
@@ -2272,13 +2272,7 @@ Results
 
 ### What results can a Facebook ads agency get in Malaysia?
 
-It depends on your industry, offer and budget. Here are four Meta results from our accounts. The dates and context are on the Live Results Board.
-
-RM11.70
-
-per WhatsApp lead
-
-Home energy services, 30 days to 18 Nov 2026. Down from RM13.06.
+It depends on your industry, offer and budget. Here are three Meta results from our accounts. The dates and context are on the Live Results Board.
 
 56%
 
@@ -2305,8 +2299,6 @@ Healthcare, Google Search: CPA RM59.12 Insurance and fintech, Google: CPL 45% lo
 Every client's numbers are updated weekly on the Live Results Board , misses included.
 
 Read the detail
-Home energy services. Leads come in as WhatsApp conversations. Over the 30 days to 18 November 2026, cost per lead was RM11.70, down from RM13.06. The best campaign ran at RM10.25 per lead with a 3.2% click-through rate. An awareness campaign alongside it ran at RM1.17 CPM. The same client also runs Google Search, at RM9.11 per WhatsApp tap.
-
 B2B services. A lead generation account we took over and rebuilt. Cost per lead fell 56% in the first 30 days, from RM37.40 to RM16.60.
 
 Beauty and wellness. On RM1,500 to RM1,800 a month, cost per lead went from RM22 to RM14.04 over three months, 36% lower. That budget sits right at the floor we suggest for Meta lead generation, so a small account can still improve.
@@ -2489,7 +2481,7 @@ Not yet
 - Your product falls under Meta's restricted or prohibited ad categories.
 
 Read the detail
-Industries. On Meta we have worked with home energy services, B2B services, beauty and wellness, and F&B, among others. The common thread is a clear offer and a team that follows up fast.
+Industries. On Meta we have worked with B2B services, beauty and wellness, and F&B, among others. The common thread is a clear offer and a team that follows up fast.
 
 Search first, or Meta first? If people already type what you sell into Google, like an urgent repair, Google Search often brings ready buyers sooner. Meta is better at reaching people who were not looking yet but will act on a good offer. Some of our clients run both. See our Google Ads agency service if Search is your gap.
 
@@ -2648,9 +2640,9 @@ CPL cut over 3 months — beauty clinic on RM1,500–1,800/mo
 
 Blended ROAS — RM321K revenue on RM18.6K seasonal spend
 
-RM11.70
+317K
 
-Cost per WhatsApp lead, home energy services, 30 days to 18 Nov 2026
+People reached for two F&B brands on a combined RM1,000, at RM1.41 CPM
 
 Common questions
 
@@ -2661,7 +2653,7 @@ The questions we hear from business owners whose Facebook ads "used to work" or 
 How much do Facebook ads cost in Malaysia?
 +
 
-Ad spend typically runs RM500–20,000/month depending on scale, with RM1,500–2,000/month the practical floor for lead generation in our accounts. Management fees are separate and start from RM800 a month, depending on objective and account size. See the full breakdown on our Meta ads pricing page . Typical Malaysian CPCs run RM0.50–3.00, with CPMs of RM8 to RM25 for conversion campaigns in our accounts. Awareness campaigns can run near RM1.30. More market benchmarks on our Malaysia statistics page .
+Ad spend typically runs RM500–20,000/month depending on scale, with RM1,500–2,000/month the practical floor for lead generation in our accounts. Management fees are separate and start from RM800 a month, depending on objective and account size. See the full breakdown on our Meta ads pricing page . Typical Malaysian CPCs run RM0.50–3.00, with CPMs of RM8 to RM25 for conversion campaigns in our accounts. Awareness campaigns can run near RM1.41. More market benchmarks on our Malaysia statistics page .
 
 Will switching agencies reset my account's performance?
 +
@@ -2790,9 +2782,9 @@ Boost 买到的是互动，不是询问。账户花了几个月的钱，算法�
 
 综合 ROAS · RM18.6K 花费换 RM321K 营收
 
-RM11.70
+317K
 
-每个 WhatsApp 询问的成本 · 家居能源服务，截至 2026 年 11 月 18 日的 30 天
+触达人数 · 两个餐饮品牌合计花费 RM1,000，CPM RM1.41
 
 常见问题
 
@@ -2803,7 +2795,7 @@ RM11.70
 在马来西亚投 FB 广告要多少钱？
 +
 
-一般每月 RM500 到 RM20,000，看规模。做询问的话，在我们的账户里，每月 RM1,500 到 RM2,000 是比较实际的底线。管理费另算，每月 RM800 起，看目标和账户规模，详细看 Meta 广告收费 （英文）。CPC 大概 RM0.50 到 RM3.00。在我们的账户里，转化广告的 CPM 大约 RM8 到 RM25，品牌曝光广告可以低到 RM1.30 左右。
+一般每月 RM500 到 RM20,000，看规模。做询问的话，在我们的账户里，每月 RM1,500 到 RM2,000 是比较实际的底线。管理费另算，每月 RM800 起，看目标和账户规模，详细看 Meta 广告收费 （英文）。CPC 大概 RM0.50 到 RM3.00。在我们的账户里，转化广告的 CPM 大约 RM8 到 RM25，品牌曝光广告可以低到 RM1.41 左右。
 
 换代理会不会让账户归零？
 +
@@ -3101,7 +3093,7 @@ Results
 
 ### What do Google Ads results look like?
 
-Four Google Ads results from accounts ADV runs or has run, anonymised by industry. Each one is on the Live Results Board with its dates.
+Three Google Ads results from accounts ADV runs or has run, anonymised by industry. Each one is on the Live Results Board with its dates.
 
 Healthcare · Google Search
 
@@ -3115,19 +3107,13 @@ RM2.41
 
 Cost per lead, down from RM4.40 over 12 months. 6,586 leads in the peak month.
 
-Home energy services · Google Search
-
-RM9.11
-
-Per WhatsApp tap, counted as the conversion.
-
 Fashion and retail · Google
 
 26x
 
 ROAS on Google, inside a 17.3x blended seasonal campaign.
 
-Healthcare and home energy: 30 days to 18 November 2026. Insurance: 12 months. Retail: a 51 day seasonal campaign across Meta, Google and TikTok. Source: ADV's Live Results Board .
+Healthcare: 30 days to 18 November 2026. Insurance: 12 months. Retail: a 51 day seasonal campaign across Meta, Google and TikTok. Source: ADV's Live Results Board .
 
 We publish the misses too. Check the board before you believe any agency's case study, ours included.
 
@@ -3135,8 +3121,6 @@ Read the detail
 Healthcare. This account runs Google Search on a five-figure monthly spend. Cost per acquisition had climbed to RM89.55, above the RM85 target. It is now back to RM59.12. The main Search campaign ran at RM63.20 and the service line campaign at RM47.11. Health ads in Malaysia also need Medicine Advertisements Board (KKLIU) approval.
 
 Insurance and fintech. Over 12 months on Google Search and Performance Max, cost per lead went from RM4.40 to RM2.41, 45% lower, while monthly spend grew from RM5,000 to RM20,000. The peak month brought in 6,586 leads. Cost per lead usually rises as spend goes up. Here it fell while spend grew four times.
-
-Home energy services. On Google Search this client pays RM9.11 per WhatsApp tap. The tap on the WhatsApp button is the conversion, because that is where these customers start the conversation.
 
 Fashion and retail. A 51 day seasonal campaign across Meta, Google and TikTok returned 17.3x ROAS overall. Google alone returned 26x. ROAS is revenue divided by ad spend, so 26x means RM26 in sales for every RM1 spent on Google.
 
@@ -5597,12 +5581,6 @@ CPA RM59.12
 Five-figure monthly spend. 30 days to 18 Nov: down from RM89.55 and back under the RM85 target CPA set on 2 Oct, after a run of rises (RM55.11 → RM61.45 → RM69.46 → RM76.78 → RM91.47 → RM89.55 → RM59.12). Main Search campaign RM63.20, service line campaign RM47.11.
 Active
 
-Home Energy Services
-Meta lead gen + awareness; Google Search
-CPL RM11.70
-30 days to 18 Nov, down from RM13.06; best campaign RM10.25/lead at 3.2% CTR; awareness at RM1.17 CPM. Google Search: RM9.11 per WhatsApp tap.
-Active
-
 Fashion & Retail
 Meta + Google + TikTok
 ROAS 17.3×
@@ -5629,11 +5607,11 @@ Want the full story behind any row — strategy, creative, budget decisions? See
 
 Board totals
 
-7
+6
 
 Engagements on the board
 
-3
+2
 
 Active accounts reporting
 
@@ -6072,12 +6050,12 @@ Programmatic advertising is projected to account for 73% of Malaysia's digital a
 (Source: Digital in Asia — Malaysia Digital Market Overview, 2025)
 
 -
-Meta lead-generation campaigns for a Malaysian home energy services business delivered lead conversations at RM13.14 each in the 30 days to 5 October 2026, with the best campaign at RM11.55 per lead and a 3.3% CTR.
-(Source: ADV Digital Marketing managed accounts, Live Results Board, October 2026)
+A Malaysian B2B services account's Meta lead-generation cost per lead fell 56% in the first 30 days after a takeover and rebuild, from RM37.40 to RM16.60.
+(Source: ADV Digital Marketing managed accounts, Live Results Board)
 
 -
-A home energy services client's Meta awareness campaign ran at RM1.30 CPM (cost per 1,000 impressions) in the 30 days to 5 October 2026, optimised for reach rather than conversions. That is far below Adamigo's 2026 projection of US$4.80 for Malaysian Meta CPMs.
-(Source: ADV Digital Marketing managed accounts, Live Results Board, October 2026)
+Meta awareness campaigns for two Malaysian F&B brands ran at RM1.41 CPM (cost per 1,000 impressions), reaching 317,000 people on a combined RM1,000 budget at RM0.016 per video view. That is far below Adamigo's 2026 projection of US$4.80 for Malaysian Meta CPMs.
+(Source: ADV Digital Marketing managed accounts, Live Results Board)
 
 -
 A Malaysian healthcare group's Google Ads cost RM91.47 per conversion over the 30 days to 5 October 2026 (on a five-figure monthly spend), after four rises in a row from RM55.11. A newer service-line campaign converted at RM64, against RM105 for the main Search campaign.
@@ -6673,11 +6651,11 @@ year: 2025
 source_name: "AlphaBeta via The Vibes (21 Oct 2021)"
 source_url: "https://www.thevibes.com/index.php/articles/business/45238/digitalisation-could-create-rm257-bil-in-annual-economic-value-by-2030"
 year: 2021
-- stat: "ADV: home energy services Meta lead conversations RM13.14 each, 30 days to 5 Oct 2026; best campaign RM11.55, 3.3% CTR"
+- stat: "ADV: B2B services Meta CPL 56% lower in the first 30 days, RM37.40 to RM16.60"
 source_name: "ADV Digital Marketing Live Results Board (internal)"
 source_url: "https://advmarketing.biz/live-results"
 year: 2026
-- stat: "ADV: home energy services Meta awareness campaign RM1.30 CPM, 30 days to 5 Oct 2026"
+- stat: "ADV: F&B two brands Meta awareness RM1.41 CPM, 317K reached on RM1,000, RM0.016 per video view"
 source_name: "ADV Digital Marketing Live Results Board (internal)"
 source_url: "https://advmarketing.biz/live-results"
 year: 2026
