@@ -5263,7 +5263,7 @@ Results
 
 ### What results can you expect from SEO, and how fast?
 
-We only publish client results that clients approve. So for SEO, here is our own website, measured the way we would measure yours: Search Console, with dates.
+We don't publish a client's SEO results without their written approval. So here is our own website, measured the way we would measure yours: Search Console, with dates.
 
 ADV's own website · Google Search Console · two 28 day periods
 
@@ -5318,7 +5318,7 @@ Our Meta ads agency page entered Bing's top 10 for two buying questions (9 Dec 2
 Impressions move first, then position, then clicks. AI mentions come last. Plan in months, not weeks.
 
 Read the detail
-What we changed. We rewrote pages around the questions people search, published Malaysian pricing pages with RM figures, kept a public weekly results board, added structured data and llms.txt, requested indexing in Google and Bing, and linked related pages. It is the same list we work through for clients.
+What we changed. We rewrote pages around the questions people search, published Malaysian pricing pages with RM figures, kept a public results board, added structured data and llms.txt, requested indexing in Google and Bing, and linked related pages. It is the same list we work through for clients.
 
 What the numbers say. Impressions rose 83% between the two periods, and average position improved from 21.0 to 16.3. Clicks went from 14 to 15. That gap is normal early on: Google shows a page for more searches before it ranks high enough to be clicked. SEO does not move in a straight line.
 
