@@ -5187,173 +5187,404 @@ Live Results Board
 URL: https://advmarketing.biz/seo-agency-kuala-lumpur
 ==============================================================================
 
-SEO Agency Kuala Lumpur — SEO, AEO & GEO Malaysia | ADV
+SEO Agency Kuala Lumpur: SEO, AEO and GEO Services | ADV
 
 WhatsApp us
 
-SEO · AEO · GEO
+ADV Digital Marketing
+/
+SEO Agency Kuala Lumpur
+
+SEO · AEO · GEO · Kuala Lumpur
 
 ## SEO Agency Kuala Lumpur
 
-We don't just rank your website on Google — we make your brand the answer AI tools cite when your customers ask the questions that matter.
+Run by Alvin Yap, founder of ADV · Updated 14 December 2026
+
+ADV is a founder-led search engine optimisation agency in Kuala Lumpur, working with businesses across Malaysia. We get you found on Google and Bing, and named in the answers from Google AI Overviews, ChatGPT, Gemini and Perplexity. You see dated numbers from your own Search Console, not promises.
 
 Get a Free SEO Audit
-See Our Services
+See our own numbers
 
-"Ranking on Google was the game. Being cited by AI is the new game. We play both."
+"Rank on Google first. Then make it easy for AI to name you. Show both with dates."
 
-What We Deliver
+Alvin Yap · Founder, ADV Digital Marketing
 
-### Six disciplines. One cohesive system.
+What we do
 
-Most SEO agencies pick one lane. We run technical SEO, content, links, local, and the two new disciplines — AEO and GEO — as a single, coordinated strategy.
+### What does an SEO agency in Kuala Lumpur do in 2026?
 
-#### Technical SEO
+The short answer
 
-Site speed, Core Web Vitals, crawlability, schema markup, XML sitemaps, canonical tags. We fix the foundation so every other piece of SEO work compounds on solid ground.
+An SEO agency in Kuala Lumpur gets your business found when people search, and in 2026 that means more than Google's blue links. It covers SEO for Google and Bing, AEO so Google can lift your answer into AI Overviews, and GEO so assistants like ChatGPT, Gemini and Perplexity name your business. The root is the same for all three: a site search engines can read, pages that answer real questions, and clear proof that you are a real local business.
 
-#### On-Page SEO
+Where your buyers search now
 
-Keyword mapping, title tags, meta descriptions, heading structure, content optimisation. Every page built to match search intent — not just keyword density.
+#### Google Search
 
-#### Link Building
+Still where most buying searches start.
 
-High-DR backlinks through PR placements, industry citations, and content-led outreach. No link farms, no PBNs — only links that build real authority.
+#### Google Maps
 
-#### Answer Engine Optimisation (AEO)
+For "near me" searches. Runs on your Google Business Profile and reviews.
 
-Direct answer blocks, question-shaped headings, and structured data so your answer is lifted into featured snippets, Google AI Overviews and voice answers.
+#### AI Overviews
 
-#### Generative Engine Optimisation (GEO)
+Google's AI summary above the results. It quotes plain answers.
 
-Brand entity building, E-E-A-T signals, and original data worth citing, so ChatGPT, Perplexity, Gemini and Google's AI Mode name your brand when buyers ask the questions you need to own.
+#### ChatGPT
 
-#### Local SEO
+People ask it who to hire. It names businesses it can find on the web.
 
-Google Business Profile optimisation, local citations, and Malaysia-specific keyword targeting for Kuala Lumpur and beyond. Built for businesses that need to be found in a specific place.
+#### Gemini
 
-The shift
+Google's assistant. It needs the same clear facts about you.
 
-### Most SEO agencies are still optimising for 2019.
+#### Perplexity
 
-Traditional SEO — ranking in Google's blue links for clicks — is still important. We do it well. But the way buyers discover answers is changing faster than most agencies are prepared to admit.
+Lists its sources under each answer. The goal is to be one.
 
-ChatGPT, Perplexity, and Google AI Overviews are now first touchpoints for millions of searches. When someone asks "who is the best digital marketing agency in KL?" they're increasingly asking an AI — not typing into a search bar.
+#### Bing
 
-AEO and GEO are the layers ADV adds on top of standard SEO: content structured so AI tools can extract it, a brand that reads as a recognised entity, and inclusion in generative summaries — not just a ranking.
+Smaller than Google, and part of the web some AI tools search.
 
-We run the same schema, entity, and structured-content work on our own site that we build for clients — we don't recommend what we don't do ourselves.
+#### Your website
 
-4.2×
+The base for all of it. Speed, structure and clear pages.
 
-Organic traffic growth in 6 months
+You do not need a separate agency for each of these. They all start from the same well built pages.
 
-12+
+Read the detail
+For a KL business , SEO usually means a page for each service you sell, signals for the areas you cover, and fixing the technical problems that stop pages from being indexed. AEO then shapes those pages so Google can quote them. GEO is about being named when someone asks an AI assistant who to hire. Those tools lean on what the web already says about you: your pages, your Google Business Profile, directories and articles that mention you. GEO is newer than SEO and nobody has a fixed formula for it yet. We would rather say that up front.
 
-Topic clusters with AI Overview presence
+ADV is a boutique digital marketing agency in Kuala Lumpur, founded in 2025. SEO, AEO and GEO is one of our five services. This page is the service: what we do for you and what it costs. If you want the background first, our guide to SEO vs AEO vs GEO in Malaysia explains how each one works. For the numbers behind search in Malaysia, see our Malaysia digital marketing statistics 2026 .
 
-72
+Results
 
-Malaysia digital marketing stats cited across the web
+### What results can you expect from SEO, and how fast?
 
-48h
+We only publish client results that clients approve. So for SEO, here is our own website, measured the way we would measure yours: Search Console, with dates.
 
-Time to index for 100% of client pages
+ADV's own website · Google Search Console · two 28 day periods
 
-The Three Layers
+18 Oct to 14 Nov 2026 Impressions
 
-### How modern search visibility is built.
+1,038
 
-ADV doesn't treat SEO, AEO, and GEO as separate services. They are three compounding layers of the same visibility strategy — each one amplifying the others. Read the full guide: SEO vs AEO vs GEO in Malaysia →
+15 Nov to 12 Dec 2026 Impressions
+
+1,895 up 83%
+
+Impressions
+
++83%
+
+From 1,038 to 1,895 appearances in Google results.
+
+Average position
+
+16.3
+
+Up from 21.0. Closer to page one, but still on page two on average.
+
+Clicks
+
+15
+
+Up from 14. Clicks lag behind impressions. This is the honest part.
+
+Source: Google Search Console, Web search, whole advmarketing.biz site, measured by ADV. Period one: 18 October to 14 November 2026. Period two: 15 November to 12 December 2026. This is ADV's own website, not a client's.
+
+AI visibility test · ADV's own website · 9 December 2026
+
+ChatGPT
+
+Named in 1 of 28 runs
+
+Gemini
+
+Named in 0 of 28 runs
+
+Google AI Overviews
+
+Named in 0 of 20 runs
+
+Method: ADV's own test. 22 fixed buying questions, asked logged out on 9 December 2026, counting the runs that named ADV. It is a small, early sample, and AI answers change from day to day.
+
+Also on Bing
+
+Our Meta ads agency page entered Bing's top 10 for two buying questions (9 Dec 2026 check)
+
+Impressions move first, then position, then clicks. AI mentions come last. Plan in months, not weeks.
+
+Read the detail
+What we changed. We rewrote pages around the questions people search, published Malaysian pricing pages with RM figures, kept a public weekly results board, added structured data and llms.txt, requested indexing in Google and Bing, and linked related pages. It is the same list we work through for clients.
+
+What the numbers say. Impressions rose 83% between the two periods, and average position improved from 21.0 to 16.3. Clicks went from 14 to 15. That gap is normal early on: Google shows a page for more searches before it ranks high enough to be clicked. SEO does not move in a straight line.
+
+How long it takes. Google's own guide to hiring an SEO says it usually takes four months to a year for changes to be made and for the benefit to show (Google Search Central, "Do you need an SEO?"). Our numbers cover eight weeks, so treat them as a start, not a finished result.
+
+AI mentions. ChatGPT named ADV in 1 of 28 runs. Gemini and Google AI Overviews did not name us at all. We publish that because it is true. We run the same kind of test for clients every month, so you can see the count move, or not.
+
+No one can promise a ranking or an AI mention. We commit to the work, the dates and honest reporting. See how we report on clients, misses included, on our Live Results Board .
+
+Every month
+
+### What does ADV do for your SEO each month?
+
+Eight jobs, done in order of what is holding your site back most. Each month you see what was done and what moved.
 
 01
 
-SEO
+#### Technical fixes
 
-#### Rank in traditional search results
-
-Technical SEO, on-page optimisation, and link building to earn rankings on Google for the keywords your customers are searching. The foundation everything else is built on.
-
-Technical SEO
-On-Page
-Link Building
-Local SEO
+Crawl errors, broken links, slow pages. First, because nothing counts until Google can read the page.
 
 02
 
-AEO
+#### Question-led pages
 
-#### Get your answer into the reply
-
-Direct answer blocks, question-shaped headings, and structured data, so your answer is lifted straight into featured snippets, Google AI Overviews and voice answers.
-
-Answer Blocks
-Featured Snippets
-AI Overviews
-Voice
-JSON-LD
+Pages built around what your buyers type, answered in the first lines.
 
 03
 
-GEO
+#### Local and Google Business Profile
 
-#### Get named by AI assistants
+Categories, services, hours and one consistent address.
 
-Entity building, E-E-A-T signals, and original data worth citing, so ChatGPT, Perplexity, Gemini and Google's AI Mode name and cite your brand in their answers.
+04
 
-ChatGPT
-Perplexity
-Gemini
-AI Mode
-Brand Entity
+#### Structured data
+
+Schema that tells search engines what each page is.
+
+05
+
+#### llms.txt
+
+A short file that points AI tools to your key pages. Small and cheap to add.
+
+06
+
+#### Internal links
+
+Related pages linked, so the important ones get found.
+
+07
+
+#### Google and Bing indexing
+
+New pages requested in both, then checked until indexed.
+
+08
+
+#### AI visibility test
+
+The same buying questions every month, reported as "named X of N runs".
+
+Every month you get
+
+Search Console numbers, with dates The AI test count What we changed, page by page What comes next
+
+You own your website, Search Console and Google Business Profile. We work in them with access you give and can take back.
+
+Read the detail
+How it starts. Every engagement starts with a free audit. You give us view only access to Search Console and GA4, plus Google Ads and Tag Manager if you run ads. We check indexing, technical problems, pages with impressions but no clicks, and how AI tools answer your buying questions today.
+
+Technical fixes. Common ones on Malaysian SME sites: pages missing from the sitemap, duplicates with no canonical tag, slow mobile pages, and old links that return errors.
+
+Question-led pages. Each page is written around one question a buyer asks, such as "how much is aircond servicing in Subang" or "which accountant in Petaling Jaya handles SST". The answer comes first, the detail after. Every page goes to you for approval before it goes live.
+
+Structured data and llms.txt. Structured data, also called schema, labels a page so machines can read it. llms.txt is a newer, proposed standard: a plain text file that points AI tools to your main pages. Not every tool reads it yet, so we treat it as a small extra.
+
+Links. We do not buy links. Good links come from pages worth citing, like our own Malaysia statistics page .
+
+The AI test. We ask a fixed list of buying questions in ChatGPT, Gemini and Google AI Overviews, logged out, several runs each, and count how often your business is named. The questions stay the same, so the counts can be compared. Alvin, the founder, runs every account himself. Read more about Alvin .
+
+Fees in RM
+
+### How much does SEO cost in Malaysia?
+
+ADV's SEO, AEO and GEO work starts from RM800 a month, depending on scope. There is no ad spend, so the fee is the main cost.
+
+What decides the scope
+
+- The size of your site
+
+- New pages needed each month
+
+- The areas you want to be found in
+
+- Technical fixes to clear first
+
+Good to know
+
+From RM800 a month Minimum engagement: 3 months Free audit first Scope in writing
+
+A cheaper fee with no technical fixes and no new pages is not cheaper. It is just less work.
+
+Read the detail
+What you pay for. With SEO there is no ad spend going to Google. You pay for the work: fixes, pages, local setup, structured data, testing and reporting. The four things above decide where you land.
+
+Market prices. SEO prices in Malaysia vary a lot by agency and scope, and we have no reliable source for a market range, so we only publish our own. Compare quotes on what is included each month.
+
+SEO or ads first? If you need leads this month, ads are faster. SEO builds something you keep. Many businesses run both. Our guide to advertising costs in Malaysia covers the ad side in RM. Our guide to choosing a digital marketing agency in Malaysia covers fees, and what to ask before you sign.
+
+The difference
+
+### SEO vs AEO vs GEO: what is the difference?
+
+Same foundation, three places to show up. SEO gets you ranked, AEO gets your answer quoted, GEO gets your business named.
+
+SEO vs AEO vs GEO compared
+What to compare | SEO | AEO | GEO
+
+Goal | Rank in Google and Bing results | Have your answer lifted into the reply | Be named and cited by AI assistants
+
+Where it shows | Search results and Google Maps | AI Overviews and featured snippets | ChatGPT, Gemini and Perplexity
+
+What we change | Site health, pages, local signals, links | Question headings, direct answers, structured data | Clear, consistent facts about you on your site and across the web
+
+How we measure | Impressions, position and clicks in Search Console | Whether your page is the one quoted | "Named X of N runs" in a fixed monthly test
+
+Watch for | Rankings for words nobody buys from | Answers that get read but not clicked | Anyone promising AI mentions
+
+Do them in order. AEO and GEO sit on top of SEO, not instead of it.
+
+Read the detail
+One well built page serves all three. Where they differ is measurement. SEO has good data in Search Console. AEO is harder to see. Search Console has only recently added a report for Google's AI features, and it gives little detail so far. GEO, the answers in ChatGPT, Gemini and Perplexity, has no official report at all, which is why we run a fixed test and show you the count.
+
+Our SEO vs AEO vs GEO guide goes deeper on how each one works. This page is about what ADV does for you. For how search fits with the rest of your marketing, see our marketing in Malaysia playbook .
+
+Red flags
+
+### How do you choose an SEO agency in Kuala Lumpur?
+
+Ask for dated proof, access to your own data, and a plain list of the monthly work. Walk away from guarantees.
+
+01 Red flag
+
+#### Guaranteed rankings, or a promised top spot
+
+No agency controls Google. Google's own guide for people hiring an SEO says no one can guarantee a number one ranking.
+
+Source: Google Search Central, "Do you need an SEO?"
+
+Ask What exactly is guaranteed, and what happens if it is missed?
+
+02 Red flag
+
+#### No access to your own Search Console
+
+If the agency set it up under its own login, or will not share it, you cannot check a single number it reports.
+
+Ask Can I have owner access to Search Console today?
+
+03 Red flag
+
+#### No dated proof
+
+A traffic chart with no dates and no source cannot be checked.
+
+Ask Which site, which months, and can you show it in Search Console?
+
+04 Red flag
+
+#### Rankings for words nobody searches
+
+Ranking first for a phrase no buyer types looks good in a report and brings in no enquiries.
+
+Ask Which of these searches brought us visitors or leads?
+
+05 Red flag
+
+#### Hundreds of links in a package
+
+Bulk links usually come from link farms or private blog networks, which Google's spam policies count against you.
+
+Ask Where will the links come from, by name?
+
+06 Ask about it
+
+#### Vague monthly work
+
+"Ongoing optimisation" is not a list. You should know which pages were fixed or written each month.
+
+Ask What exactly did you change last month, and on which pages?
+
+Read the detail
+Who does the work. Ask who will write your pages and fix your site each month, and whether you can reach them directly. At ADV that is Alvin, the founder, and messages get a reply within 2 business hours.
+
+Reporting. A good monthly SEO report shows impressions, clicks and position from Search Console with the dates, the pages that changed, and what comes next. If an agency sells AI visibility work, ask to see how it measures it.
+
+For a fuller checklist, with a scorecard you can print, see our guide to choosing a digital marketing agency .
 
 Common questions
 
-### SEO questions, answered honestly.
+### What do people ask before hiring an SEO agency?
 
-If your question isn't covered here, message us on WhatsApp — we reply fast and we'll give you a straight answer.
+Short answers on cost, timing, guarantees and ownership.
 
-How long does SEO take to show results in Malaysia?
+Have a question that is not here? WhatsApp us. Replies within 2 business hours.
+
+How much does SEO cost in Malaysia?
 +
 
-Most technical fixes ship within days; results take longer. For rankings, expect 3–6 months for competitive terms in Malaysia — faster for long-tail keywords and local queries. Local SEO for Kuala Lumpur-based terms can show movement within 4–8 weeks when Google Business Profile and citation signals are properly set up.
+It depends on the agency and the scope. ADV's SEO, AEO and GEO work starts from RM800 a month, depending on the size of your site and how much work each month needs. There is no ad spend with SEO. The minimum engagement is 3 months, and it starts with a free audit.
 
-What's AEO and why does it matter now?
+How long does SEO take to work?
 +
 
-AEO (Answer Engine Optimisation) gets your answer lifted straight into the reply: featured snippets, Google AI Overviews and voice answers. As more searches get answered before anyone clicks a link, being that answer is becoming as important as ranking on Google. ADV implements AEO through direct answer blocks, question-shaped headings, and structured data. The SEO vs AEO vs GEO guide walks through how it works.
+Months, not weeks. Technical fixes can go in during the first month; rankings take longer. Google's guide to hiring an SEO says it usually takes four months to a year to make changes and see the benefit. On our own site, impressions rose 83% from the 28 days to 14 November 2026 to the 28 days to 12 December 2026, while clicks went from 14 to 15.
 
-What's GEO?
+Do you guarantee rankings?
 +
 
-GEO (Generative Engine Optimisation) gets your brand named and cited inside ChatGPT, Perplexity, Gemini and Google's AI Mode. GEO involves brand entity building, E-E-A-T signals, and original data worth citing, so generative AI includes your business in its answers. It builds on SEO and AEO, and remains a newer, fast-moving discipline even among agencies that have started offering it.
+No. No one controls Google's rankings or what an AI assistant says, and Google itself says no one can guarantee a number one ranking. We commit to the monthly work, dated reports and honest numbers, including the months when they do not move.
 
-Do you do link building?
+What are AEO and GEO?
 +
 
-Yes. ADV builds links through content-led outreach and PR placements — including press mentions and industry citations. Our own Malaysia Digital Marketing Statistics page is an example of the linkable research assets we build. We do not use link farms, private blog networks (PBNs), or low-quality directory spam. Every link is earned from a real publication or relevant industry site, and built to withstand algorithm updates.
+AEO, answer engine optimisation, shapes your pages so Google can lift your answer into AI Overviews and featured snippets. GEO, generative engine optimisation, works on getting your business named by AI assistants like ChatGPT, Gemini and Perplexity. Both build on normal SEO, so we do them together.
 
-Can you help with local SEO for KL businesses?
+Do I own everything?
 +
 
-Yes. Local SEO is core to our Malaysia service offering. We handle Google Business Profile optimisation, local keyword targeting for Kuala Lumpur and surrounding areas, local citation building across relevant Malaysian directories, and review strategy. Local SEO is particularly effective for service businesses, clinics, retailers, and professional services operating in KL and Selangor.
+Yes. Your website, the pages we write, Search Console, GA4 and your Google Business Profile all stay under your business. We work in them with access you give and can take back. If you leave, everything stays with you.
 
-We've done SEO before with no results — why would this be different?
+Do you also run ads?
 +
 
-Most SEO engagements fail because they are either technical-only (fixing crawl errors without creating demand) or content-only (publishing blog posts without fixing foundational issues). ADV starts with an audit to identify exactly what went wrong, fixes the technical and structural foundation, then layers AEO and GEO on top — the combination most SEO-only engagements skip. We run this same approach on our own site; we don't recommend what we don't do ourselves.
+Yes. ADV also runs Google Ads, Meta Ads and TikTok Ads, plus marketing automation. Ads bring in leads sooner while SEO builds up, and the search terms from Google Ads show us which questions deserve a page of their own.
 
 Get started
 
-### Your customers are asking questions. Make sure your brand is the answer.
+### Ready for a free SEO audit?
 
-Start with a free SEO audit — we'll review your current technical setup, identify ranking gaps, and show you where AEO and GEO can create visibility your competitors don't have yet.
+Give us view only access to Search Console and GA4. We will show you what is blocking your site, which pages are close to page one, and how AI tools answer your buying questions.
 
-Get Your Free SEO Audit
+Go deeper
 
-We typically reply within a few hours. No brief needed — just tell us your website and what you're trying to grow.
+SEO vs AEO vs GEO in Malaysia: the Guide
+Malaysia Digital Marketing Statistics 2026
+Marketing in Malaysia Playbook
+Choosing a Digital Marketing Agency in Malaysia
+Live Results Board
+About Alvin Yap
 
-Or email us at sales@advmarketing.biz
+Other services
+
+Google Ads Agency Malaysia
+Meta Ads Agency Malaysia: Facebook and Instagram
+AI Marketing Automation Malaysia
+
+Get a Free SEO Audit
+
+Email Alvin
+
+WhatsApp +60 16 334 3549 · Email sales@advmarketing.biz
+
+No brief needed. Tell us your website and what you want to grow. Replies within 2 business hours.
 
 
 ==============================================================================
